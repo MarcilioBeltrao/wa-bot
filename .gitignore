@@ -1,0 +1,15 @@
+# Node
+node_modules/
+logs/
+*.log
+
+# Credenciais e dados locais
+.env
+.env_dev
+.env_prod
+auth_info_baileys/
+data/
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+{
+    "VPS_HOST": "72.61.2.15",
+    "VPS_USER": "root",
+    "VPS_PORT": 22,
+    "VPS_PATH": "/root/apps/wa-bot",
+    "USE_ENV_FILE": true,
+    "ENV_FILE_NAME": ".env",
+    "NOTES": [
+        "Edite VPS_HOST com o IP/domínio do seu VPS (Hostinger).",
+        "Se o usuário não for root, ajuste VPS_USER.",
+        "Não subimos nada ainda: este passo é só para testar o SSH."
+    ]
+}
